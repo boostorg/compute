@@ -13,7 +13,7 @@
 
 #include <boost/compute/container/string.hpp>
 #include <boost/compute/container/basic_string.hpp>
-#include <boost/test/output_test_stream.hpp>
+#include <boost/test/tools/output_test_stream.hpp>
 
 #include "context_setup.hpp"
 #include "check_macros.hpp"
