@@ -39,6 +39,18 @@ BOOST_AUTO_TEST_CASE(value_type)
     ));
 }
 
+BOOST_AUTO_TEST_CASE(dereference)
+{
+    const boost::compute::constant_iterator<int> iter(42);
+    BOOST_STATIC_ASSERT((
+        boost::is_same<
+            boost::compute::constant_iterator<int>::reference,
+            const int&
+        >::value
+    ));
+    BOOST_CHECK_EQUAL(*iter, 42);
+}
+
 BOOST_AUTO_TEST_CASE(distance)
 {
     BOOST_CHECK_EQUAL(
